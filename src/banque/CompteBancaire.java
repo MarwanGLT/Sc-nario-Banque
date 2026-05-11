@@ -11,8 +11,35 @@ package banque;
  */
 public class CompteBancaire {
     private float solde;
+    private String name;
+    
     public CompteBancaire(){
          solde=0;
+    }
+    
+    public float getSolde() {
+        return solde;
+    }
+    
+    public void setSolde(float solde){
+        if (solde < 0) {
+        System.out.println("Vous ne pouvez pas mettre de valeur en dessous de 0 !");
+        } else {
+            this.solde = solde;
+        }   
+    }
+    
+    public String getNom() {
+        return name;
+    }
+    
+    public void setNom(String name){
+        if (name.equals("")) {
+            System.out.println("Entre un nom valide !");
+        } else {
+            this.name = name;
+        }
+    
     }
 }
 

@@ -15,9 +15,10 @@ public class Banque {
      */
     public static void main(String[] args) {
         CompteBancaire c = new CompteBancaire();
-        c.solde = -500;
-        System.out.println("Solde : " + c.solde);
-
+        c.setSolde (500);
+        System.out.println(c.getSolde());
+        c.setNom("Karar");
+        System.out.println(c.getNom());
     }
     
 }
